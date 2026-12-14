@@ -1,0 +1,6 @@
+# Generated navigation, provenance, and maintenance documents use LF.
+*.md text eol=lf
+sync-log/*.tsv text eol=lf
+
+# Archive source copies retain their original bytes even when they are Markdown.
+archive/** -text -eol

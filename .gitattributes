@@ -1,0 +1,6 @@
+# Source-preserving archive copies must retain their original line-ending bytes.
+archive/** -text
+
+# Generated navigation, provenance, and maintenance documents use LF.
+*.md text eol=lf
+sync-log/*.tsv text eol=lf

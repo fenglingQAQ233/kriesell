@@ -9,7 +9,7 @@
 | 正式编号 | 冻结定本（仓库内路径） | 状态／必要边界 | 原始 Windows 路径 | SHA-256 |
 |---|---|---|---|---|
 | 214 | [分色分划真亏的三块集中与锐界](archive/four/2026-12-14/214/定本.md) | APPROVE；同一给定外包的分色分划亏量界，另有同图好返回；非原题反例。 | `D:\MathConjectureAudit\proof-Kriesell\跨领域4号专线\分色分划真亏的三块集中与锐界.md` | `0b62ba7a21ecdacef5f0b7a3b9d3a02b348a1a52aab8d60d06e56c8ebf2ed018` |
-| 215 | [原图唯一薄三分划与多脚外包的实色回展](archive/four/2026-12-14/215/定本.md) | APPROVE；规定模型下薄三分划唯一及受限回展；不能拼接不同返回。 | `D:\MathConjectureAudit\proof-Kriesell\跨领域4号专线\原图唯一薄三分划与多脚外包的实色回展.md` | `d07ed1cbf7933d18ed6c3e19cf3569f166f90bec2f754d11f2fadcd82e635d74` |
+| 215 | [原图唯一薄三分划与多脚外包的实色回展](archive/four/2026-12-14/215/定本.md) | **UNVERIFIED**；独审先有 APPROVE，后续同一记录又称“终审判定与返行归类”未决，无法确认后者是否被最终签出。保留定本与原始审查记录，不替审查者改判。 | `D:\MathConjectureAudit\proof-Kriesell\跨领域4号专线\原图唯一薄三分划与多脚外包的实色回展.md` | `d07ed1cbf7933d18ed6c3e19cf3569f166f90bec2f754d11f2fadcd82e635d74` |
 | 216 | [低余量端集的外路删减与双星配平](archive/four/2026-12-14/216/定本.md) | APPROVE；低余量、明列内池/割间隙条件；不保证所需最低集存在或一般高余量。 | `D:\MathConjectureAudit\proof-Kriesell\跨领域4号专线\低余量端集的外路删减与双星配平.md` | `725b952b080a64f4d31c04bd1fbe5a36747176733071c9ffad46b169abaab8b2` |
 | 217 | [空交族的森林计数与单星半阶界](archive/four/2026-12-14/217/定本.md) | APPROVE；明列间隙和同图接口条件；局部模型路线反控不否定原题。 | `D:\MathConjectureAudit\proof-Kriesell\跨领域4号专线\空交族的森林计数与单星半阶界.md` | `fe8efeca8c88f5a195750e0e75c7ff5994e33d6d1972718c9ec3f5329d49f063` |
 | 218 | [长片扩段与含星紧岸的低余量超集严格升价](archive/four/2026-12-14/218/定本.md) | **修订版 APPROVE**；仅归档生效修订稿。早期版 REQUEST_CHANGES 不复制为现行定本，也不继承其状态。 | `D:\MathConjectureAudit\proof-Kriesell\跨领域4号专线\长片扩段与含星紧岸的低余量超集严格升价.md` | `cc5963299718c8cb36070c07d3a498d402eddcfb25f31a666ba1c19ac2894ea5` |
